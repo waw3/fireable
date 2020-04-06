@@ -5,3 +5,5 @@ tests/temp
 .phpunit.result.cache
 .DS_Store
 .phpunit.xml
+config.bat
+node_modules
